@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <h1>🐍 SNAKE</h1>
+
+    <div id="scoreboard">
+      <div><span>Score </span><strong id="score">0</strong></div>
+      <div><span>Best &nbsp;</span><strong id="high-score">0</strong></div>
+    </div>
+
+    <div id="canvas-wrapper">
+      <canvas id="gameCanvas"></canvas>
+
+      <div id="overlay">
+        <h2 id="overlay-title">Snake</h2>
+        <p id="overlay-msg">Use arrow keys or WASD to move</p>
+        <button id="start-btn">Start Game</button>
+      </div>
+    </div>
+
+    <p id="controls">Arrow Keys / WASD to move &nbsp;·&nbsp; Space to start</p>
+  </div>
+
+  <script src="snake.js"></script>
+</body>
+</html>
